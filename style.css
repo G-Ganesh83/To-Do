@@ -1,5 +1,5 @@
 *{
-
+    box-sizing: border-box;
 }
 body{
     background-color: rgb(244, 239, 239);
@@ -46,7 +46,7 @@ body{
     list-style-type: none;
     padding: 0;
 }
-.task{
+.task-container{
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -61,30 +61,30 @@ body{
     margin: 10px;
 
 }
-.completed{
+
+.task-btn button{
     margin: 10px;
-    color: white;
     height: 30px;
     width: 90px;
     border-radius: 6px;
+
+}
+.completed{
+    color: white;
     background-color: rgb(0, 128, 0,0.5);
     border: 1px solid green;
 }
 .edit{
-    margin: 10px;
-    color: black;
-    height: 30px;
-    width: 90px;
-    border-radius: 6px;
     background-color: rgb(255, 255, 0,0.5);
     border: 1px solid rgb(197, 197, 0);
 }
 .delete{
-    margin: 10px;
     color: white;
-    height: 30px;
-    width: 90px;
-    border-radius: 6px;
     background-color: rgb(255, 0, 0,0.5);
     border: 1px solid red;
+}
+
+button:hover{
+    opacity: 0.7;
+    cursor: pointer;
 }
