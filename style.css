@@ -74,6 +74,11 @@ body{
     background-color: rgb(0, 128, 0,0.5);
     border: 1px solid green;
 }
+.done{
+    opacity: 0.5;
+    text-decoration: line-through;
+    background-color: rgba(0, 0, 0, 0.5);
+}
 .edit{
     background-color: rgb(255, 255, 0,0.5);
     border: 1px solid rgb(197, 197, 0);
