@@ -66,5 +66,41 @@ taskContainer.addEventListener("click",(e)=>{
         console.log(targetItem)
         targetItem.classList.toggle("done");
     }
+    if(e.target.classList.contains("edit")){
+        const container = e.target.closest(".task-container");
+        const targetItem = container.querySelector(".task-name");
+        const editBtn = e.target;
+
+        if(editBtn.innerText === "Edit"){
+            const editInput = document.createElement("input");
+            editInput.type = "text";
+            editInput.classList.add("edit-input");
+            editInput.value = targetItem.innerText;
+
+            container.replaceChild(editInput,targetItem);
+
+            editBtn.innerText = "Save";
+        }
+
+        else {
+            const inputField = container.querySelector(".edit-input");
+            const newValue = inputField.value.trim();
+
+            if(newValue != ""){
+                const newSpan = document.createElement("span");
+                newSpan.classList.add("task-name");
+                newSpan.innerText = newValue;
+
+                container.replaceChild(newSpan,inputField);
+
+                editBtn.innerText = "Edit";
+
+            }
+            else{
+                alert("Task Name cannot be empty");
+            }
+        }
+        
+    }
 })
 

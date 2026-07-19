@@ -19,14 +19,18 @@ body{
 .add-task{
     margin: 10px;
     padding:10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .task-input{
     margin: 10px;
     padding:10px;
-    height: 25px;
+    height: 45px;
     width: 500px;
     border: 1px solid black;
+    border-radius: 6px;
     outline: none;
 }
 
@@ -36,6 +40,7 @@ body{
     height: 45px;
     width: 75px;
     border: 1px solid black;
+    border-radius: 6px;
 }
 
 .display{
@@ -60,6 +65,16 @@ body{
 .task-name{
     margin: 10px;
 
+}
+
+.edit-input {
+    font-size: 1rem;
+    padding: 4px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    flex-grow: 1; /* If you're using flexbox layout, this stretches it nicely */
+    margin-right: 10px;
+    outline: none;
 }
 
 .task-btn button{
